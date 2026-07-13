@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="Chat_Client">
+    <file>Resource/paperclip.png</file>
+  </qresource>
+</RCC>
